@@ -1,83 +1,37 @@
 <div align="center">
 
-<pre>
-                 _     _           _   ____   ____
-                | |   (_)         | | / ___| / ___|
- __   _____  ___| |__  _  __ _  ___| | \___ \| |
- \ \ / / _ \/ __| '_ \| |/ _` |/ _ \ |  ___) | |
-  \ V /  __/ (__| | | | | (_| |  __/ | |____/| |___
-   \_/ \___|\___|_| |_|_|\__, |\___|_|      \____|
-                           __/ |
-                          |___/
-</pre>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" alt="Vishal SJ — terminal-style developer profile" width="100%">
+</picture>
 
 </div>
 
-<table>
-<tr>
-<td width="42%" valign="middle">
+## `whoami`
 
-<pre>
-          .-""""-.
-        .'  .--.  '.
-       /   /    \   \
-      |   |  .-. |   |
-      |   | (   )|   |
-      |   |  '-' |   |
-       \   \    /   /
-        '.  '--'  .'
-          '-.__.-'
-        .--|    |--.
-       /   |    |   \
-      /    |    |    \
-     /_____|____|_____\
-       /  /      \  \
-      /__/        \__\
-</pre>
+I'm **Vishal SJ** (`VishalSJ07`), a B.Sc. Computer Science student interested in building useful software and exploring web development and AI/ML.
 
-</td>
-<td width="58%" valign="top">
+- **Currently learning:** Java, Python and MySQL
+- **Web technologies:** HTML, CSS, JavaScript and Bootstrap
+- **Tools:** Git, GitHub, VS Code and Firebase
+- **Interests:** Web development, AI/ML, automation and software projects
 
-<pre>
-vishalsj@github
-------------------------------
-OS        : Windows
-Host      : VishalSJ07
-Kernel    : Student / Developer
-Uptime    : Always learning
-Editor    : VS Code
-Terminal  : Git Bash / PowerShell
+## `projects`
 
-------------------------------
-Languages.Programming
-          : Java, Python, JavaScript
-Languages.Web
-          : HTML, CSS, Bootstrap
-Database  : MySQL
+| Project | Description |
+|:--|:--|
+| **Factrion** | AI operational copilot concept for MSMEs |
+| **Sentry Email** | Email-focused application |
+| **Task-On** | Task-management web application |
+| **WebAesir** | Website development initiative |
 
-------------------------------
-Tools
-          : Git, GitHub, Firebase
-Interests : AI / ML, Web Development
-          : Automation, Software Projects
+## `connect`
 
-------------------------------
-Contact
-GitHub    : github.com/VishalSJ07
+- GitHub: [@VishalSJ07](https://github.com/VishalSJ07)
 
-------------------------------
-GitHub Stats
-Repositories : [live]
-Followers    : [live]
-Stars        : [live]
-</pre>
-
-</td>
-</tr>
-</table>
+---
 
 <div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=VishalSJ07&style=flat-square&color=bd8b45&label=PROFILE+VIEWS" alt="Profile views"/>
-
+  <sub><code>while (learning) { build(); }</code></sub>
 </div>
